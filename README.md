@@ -91,12 +91,12 @@ Type your questions. Type `exit` or `quit` to end the chat.
 ## Example
 
 ```
-🤖 Hello! I'm a real-time AI assistant. What's new?
+Hello! I'm a real-time AI assistant. What's new?
 You: what are the latest developments in AI regulation?
-🤖 Thinking...
-🤖: [answer grounded in live search results]
+Thinking...
+: [answer grounded in live search results]
 You: exit
-🤖 Goodbye!
+Goodbye!
 ```
 
 ---
